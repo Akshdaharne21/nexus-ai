@@ -6,3 +6,5 @@ pydantic-settings
 anthropic
 pytest
 httpx
+pgvector
+fastembed
